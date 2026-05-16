@@ -1,0 +1,52 @@
+timestamp,user_input,ai_response,intent_category,entities_found,greetings,dates,emails,phones,commands
+2026-05-16 14:03:56,hello,Good afternoon! How can I assist you?,greeting,greetings: ['hello'],hello,,,,
+2026-05-16 14:04:07,what time is it,The current time is 2:04 PM.,datetime,"questions: ['what', 'is it']",,,,,
+2026-05-16 14:04:27,add task buy groceries from the market,"Your task has been added. You now have one task, 'buy groceries from the market', with medium priority.",task_management,none,,,,,add
+2026-05-16 14:04:47,add task finish project report with high priority,"{""status"": ""success"", ""message"": ""Task #2 added: 'finish project report' (Priority: high)"", ""task_id"": 2}",task_management,none,,,,,add
+2026-05-16 14:05:08,show my tasks,You have 2 pending tasks: finish project report and buy groceries from the market.,task_management,none,,,,,show
+2026-05-16 14:05:29,save note meeting at 3pm tomorrow with john@email.com about the project,Note saved as 'Meeting with John'.,note_taking,dates: ['tomorrow']; times: ['3pm']; emails: ['john@email.com']; has_entities: True,,tomorrow,john@email.com,,save
+2026-05-16 14:05:48,remember my name is harshit,"{""type"": ""function"", ""name"": ""remember_fact"", ""parameters"": {""key"": ""user_name"", ""value"": ""harshit""}}",memory,none,,,,,remember
+2026-05-16 14:06:21,what is machine learning in simple words,"{""status"": ""opened browser"", ""term"": ""machine learning in simple words""}",general_question,questions: ['what'],,,,,
+2026-05-16 14:10:06,thank you,You're welcome! Let me know if you need anything else.,general,thanks: ['thank you'],,,,,
+2026-05-16 14:15:00,hi,Good afternoon! How can I assist you?,greeting,greetings: ['hi'],hi,,,,
+2026-05-16 14:15:17,hi  how are you,Good afternoon! How can I assist you?,greeting,greetings: ['hi']; questions: ['how'],hi,,,,
+2026-05-16 14:19:06,hi,Good afternoon! How can I assist you?,greeting,greetings: ['hi'],hi,,,,
+2026-05-16 14:19:29,can you open excel,Excel is now open.,system_control,questions: ['can you'],,,,,open
+2026-05-16 14:20:09,i am sorry but i cannot directly interact with your devices for software like opening your document on microsoft,"{""status"": ""success"", ""app"": ""Microsoft Word""}",general,none,,,,,
+2026-05-16 14:20:31,can you type what is my name in excel sheet,I'm having trouble connecting to my brain. Please try again.,memory,"questions: ['can you', 'what']",,,,,
+2026-05-16 14:20:51,hey  can you type what is,Good afternoon! How can I assist you?,greeting,"greetings: ['hey']; questions: ['can you', 'what']",hey,,,,
+2026-05-16 14:21:28,what is the weather,"I'm sorry, but I'm unable to get the current weather. Can you please provide a location so I can try again?",weather,questions: ['what'],,,,,
+2026-05-16 14:24:24,open excel sheet and write what is,"I've opened an Excel sheet and typed ""what is"".",system_control,questions: ['what'],,,,,"open, write"
+2026-05-16 14:24:38,it's not what is,I'm having trouble connecting to my brain. Please try again.,general_question,questions: ['what'],,,,,
+2026-05-16 14:24:47,what trouble your,I didn't quite catch that. Could you repeat or rephrase your question? I'm here to help with any questions or tasks you have.,general_question,questions: ['what'],,,,,
+2026-05-16 14:25:05,you write what is my name,"I don't have information about your name. If you'd like to share it, I can try to remember it for our conversation.",memory,questions: ['what'],,,,,write
+2026-05-16 14:32:22,", save a note about my meeting tomorrow at 5pm with amit@company.com",I've saved a note about your meeting with amit@company.com for tomorrow at 5pm.,note_taking,dates: ['tomorrow']; times: ['5pm']; emails: ['amit@company.com']; has_entities: True,,tomorrow,amit@company.com,,save
+2026-05-16 14:32:22,hello,Good afternoon! How can I assist you?,greeting,greetings: ['hello'],hello,,,,
+2026-05-16 14:32:24,", add a high priority task to finish the hackathon project",I've added a high-priority task to finish the hackathon project. The task has been successfully added as task #3.,general,none,,,,,add
+2026-05-16 14:32:27,", open notepad and type welcome to project","Notepad has been opened and the text ""welcome to project"" has been typed.",system_control,none,,,,,open
+2026-05-16 14:32:30,", what is the weather like in new delhi?",The current weather in New Delhi is sunny with a temperature of 39°C.,weather,questions: ['what'],,,,,
+2026-05-16 14:41:24,hey  hi how are you,Good afternoon! How can I assist you?,greeting,"greetings: ['hey', 'hi']; questions: ['how']","hey, hi",,,,
+2026-05-16 14:42:00,what is,"I'm happy to help you with your question, but it seems like you didn't finish asking. Could you please provide more details about what you would like to know?",general_question,questions: ['what'],,,,,
+2026-05-16 14:42:12,what is current time,The current time is 2:42 PM.,datetime,questions: ['what'],,,,,
+2026-05-16 14:42:43,ok open excel sheet,The Excel application is now open.,system_control,none,,,,,open
+2026-05-16 14:42:53,write my name is,"You didn't tell me your name, please complete the sentence.",general,none,,,,,write
+2026-05-16 14:43:34,hey there i would,Good afternoon! How can I assist you?,greeting,greetings: ['hey'],hey,,,,
+2026-05-16 14:43:45,what's the weather forecast,The current weather is partly cloudy with a temperature of 31°C.,weather,questions: ['what'],,,,,
+2026-05-16 14:44:08,what is my name,"I don't have your name in my records, could you please tell me what it is?",memory,questions: ['what'],,,,,
+2026-05-16 14:45:17,write what is,"You've started a question with ""what is."" Please continue so I can provide more information.",general_question,questions: ['what'],,,,,write
+2026-05-16 14:45:34,open,Notepad is now open. What would you like to do next?,general,none,,,,,open
+2026-05-16 14:45:45,open,Notepad is now open.,general,none,,,,,open
+2026-05-16 14:45:54,i want a spreadsheet,I've opened Excel for you. Would you like to create a new spreadsheet or open an existing one?,general,none,,,,,
+2026-05-16 14:46:14,can you write,I'm having trouble connecting to my brain. Please try again.,general_question,questions: ['can you'],,,,,write
+2026-05-16 14:47:09,open,Notepad has been opened.,general,none,,,,,open
+2026-05-16 14:47:20,not notepad its spreadsheet excel sheet,"{""status"": ""success"", ""app"": ""excel""}",general,none,,,,,
+2026-05-16 14:47:27,your opening,I don't have a stored opening message. How can I assist you today?,general,none,,,,,
+2026-05-16 14:48:04,something else about an existing worksheet in your excel,I'm having trouble connecting to my brain. Please try again.,general,none,,,,,
+2026-05-16 14:53:47,", my name is basha and i am a software engineer.","{""status"": ""success"", ""message"": ""I will remember that user_name is basha"", ""key"": ""user_name"", ""value"": ""basha""}",general,none,,,,,
+2026-05-16 14:53:47,", what is my name and what do i do?","{""status"": ""success"", ""item_name"": ""user_name"", ""value"": ""basha""}",memory,"questions: ['what', 'what']",,,,,
+2026-05-16 14:53:48,", save a note about my meeting tomorrow at 5pm with amit@company.com",I've saved a note about your meeting with amit@company.com tomorrow at 5pm.,note_taking,dates: ['tomorrow']; times: ['5pm']; emails: ['amit@company.com']; has_entities: True,,tomorrow,amit@company.com,,save
+2026-05-16 14:53:49,", can you open excel please?",I've opened Excel for you.,system_control,questions: ['can you'],,,,,open
+2026-05-16 14:54:42,how are you today,Good afternoon! How can I assist you?,greeting,dates: ['today']; questions: ['how']; has_entities: True,,today,,,
+2026-05-16 14:54:52,what do the task today,I'm having trouble connecting to my brain. Please try again.,general_question,dates: ['today']; questions: ['what']; has_entities: True,,today,,,
+2026-05-16 14:55:10,i am having what happened to your,I'm having trouble connecting to my brain. Please try again.,general_question,questions: ['what'],,,,,
+2026-05-16 14:55:41,zomato open,I'm having trouble connecting to my brain. Please try again.,general,none,,,,,open

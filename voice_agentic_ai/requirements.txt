@@ -1,0 +1,31 @@
+# ═══════════════════════════════════════════════════════════════
+# Project JARVIS — Python Dependencies
+# ═══════════════════════════════════════════════════════════════
+
+# Core AI / LLM
+groq>=0.4.2
+
+# Environment
+python-dotenv>=1.0.0
+
+# Voice I/O
+pyttsx3>=2.90
+SpeechRecognition>=3.8.1
+sounddevice>=0.5.0
+soundfile>=0.13.0
+
+# GUI
+PyQt6>=6.6.0
+
+# Data & File Handling
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# System Control (Windows)
+pycaw>=20240210
+comtypes>=1.2.0
+pyautogui>=0.9.54
+keyboard>=0.13.5
+
+# Web & Network
+requests>=2.31.0
